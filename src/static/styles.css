@@ -91,13 +91,19 @@ section h3 {
 }
 
 .participants-list {
-  margin-left: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   color: #444;
 }
 
 .participants-list li {
-  margin-bottom: 4px;
-  padding-left: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  padding: 0;
 }
 
 .participants-list li:last-child {
@@ -107,7 +113,25 @@ section h3 {
 .participants-list .no-participants {
   color: #777;
   font-style: italic;
-  list-style-type: circle;
+  justify-content: flex-start;
+}
+
+.delete-participant {
+  border: none;
+  background: transparent;
+  padding: 2px 4px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.delete-participant:hover {
+  transform: scale(1.1);
+}
+
+.delete-participant:focus-visible {
+  outline: 2px solid #3949ab;
+  outline-offset: 2px;
 }
 
 .form-group {
